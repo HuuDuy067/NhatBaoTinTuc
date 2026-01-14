@@ -1,0 +1,5 @@
+{
+  "name": "Nhật báo Tin tức - Hệ thống Quản trị Nội dung",
+  "description": "Một ứng dụng tin tức hiện đại tích hợp hệ thống quản lý nội dung (CMS), được thiết kế với giao diện đẹp mắt, hỗ trợ chế độ sáng/tối và các tính năng AI để tóm tắt bài viết.",
+  "requestFramePermissions": []
+}
